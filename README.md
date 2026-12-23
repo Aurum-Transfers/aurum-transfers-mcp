@@ -1,5 +1,7 @@
 # Aurum Transfers MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aurum-transfers-aurum-transfers-mcp-0496e8dc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aurum-transfers-aurum-transfers-mcp-0496e8dc)
+
 **Free global travel comparison for any AI assistant. Paste one URL, no sign-up, no API key.**
 
 ```
